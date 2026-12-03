@@ -1,13 +1,13 @@
 {
   "dependencies": {
     "@stellar/stellar-sdk": "^17.1.0",
-    "body-parser": "^2.3.0",
+    "body-parser": "^2.4.0",
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "follow-redirects": "^1.16.2",
-    "minimatch": "^11.0.1",
+    "minimatch": "^11.0.8",
     "path-to-regexp": "^8.4.2",
-    "tar": "^7.5.21",
+    "tar": "^8.0.2",
     "undici": "^8.12.3"
   },
   "type": "module"
