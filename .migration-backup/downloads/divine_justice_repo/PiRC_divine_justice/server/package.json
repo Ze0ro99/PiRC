@@ -4,9 +4,9 @@
   "dependencies": {
     "express": "^4.22.3",
     "follow-redirects": "^1.16.2",
-    "minimatch": "^11.0.1",
+    "minimatch": "^11.0.10",
     "path-to-regexp": "^8.4.2",
-    "tar": "^7.5.21",
+    "tar": "^8.0.2",
     "undici": "^8.12.3"
   }
 }
